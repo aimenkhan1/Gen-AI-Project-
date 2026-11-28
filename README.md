@@ -63,32 +63,24 @@ These results are based on one seed and 45 test days. Therefore, they should not
 .
 ├── README.md
 ├── requirements.txt
-├── github_link.txt
 ├── data/
-│   └── README.md
+│   └── energydata_complete.csv
 ├── notebooks/
 │   ├── 01_RCGAN_final_v2.ipynb
 │   └── 02_RCWGAN_final.ipynb
 ├── results/
-│   ├── RCWGAN_vs_RCGAN_project_summary.pdf
 │   └── figures/
 ├── paper/
-├── proposal/
-│   ├── project_proposal.md
-│   └── project_proposal.docx
-└── report/
-    ├── final_report.docx
-    └── final_report.pdf
+
 ```
 
 ### **Folder Description**
 
-- **data/** – Instructions for downloading and preparing the UCI electricity dataset.
+- **data/** –  UCI electricity dataset.
 - **notebooks/** – Implementation, training, and evaluation of both GAN models.
-- **results/** – Project results, summary PDF, and report figures.
+- **results/** –   report figures.
 - **paper/** – Reference research paper.
-- **proposal/** – Original project proposal.
-- **report/** – Final project report in DOCX and PDF formats.
+
 
 ## **5. How to Run the Project**
 
