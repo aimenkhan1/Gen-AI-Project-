@@ -1,0 +1,7 @@
+# Python 3.10+ ; the notebooks were run on Google Colab
+tensorflow>=2.16        # Keras 3 (needed for GRU use_cudnn and .weights.h5 files)
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
