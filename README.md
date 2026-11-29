@@ -71,6 +71,10 @@ These results are based on one seed and 45 test days. Therefore, they should not
 ├── results/
 │   └── figures/
 ├── paper/
+│   └── reference_paper.pdf
+└── docs/
+    ├── Project Proposal.pdf
+    └── Project Report.pdc
 
 ```
 
@@ -80,7 +84,7 @@ These results are based on one seed and 45 test days. Therefore, they should not
 - **notebooks/** – Implementation, training, and evaluation of both GAN models.
 - **results/** –   report figures.
 - **paper/** – Reference research paper.
-
+- **docs/** – Final project report and supporting documentation.
 
 ## **5. How to Run the Project**
 
