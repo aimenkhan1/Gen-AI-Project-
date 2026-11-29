@@ -74,7 +74,7 @@ These results are based on one seed and 45 test days. Therefore, they should not
 │   └── reference_paper.pdf
 └── docs/
     ├── Project Proposal.pdf
-    └── Project Report.pdc
+    └── Project Report.pdf
 
 ```
 
